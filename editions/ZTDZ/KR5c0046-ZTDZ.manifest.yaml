@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5c0046/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0046/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 道德經古本篇
+  date: '2015-08-29 00:17:08.445531'
+  source:
+    repository: kanripo
+    path: KR5c0046
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0046_000-ZTDZ.yaml, hash: 'sha256:33fe26a3728d45214f098d354c2a436e1123458fba8e783414539477bd820c09'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0046_000-ZTDZ.markers.yaml, hash: 'sha256:b6607776732a45399847e3dab9b63796e1bb1d9d58bd193a0679f014ddd69c6b'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0046_SJB_000-110482a
+    span:
+    - body
+    - 0
+    - 6396
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:fffaeb9c122b3dae995e1a9b2b2453939ba2aef23650783dbdb9de2415077d95
